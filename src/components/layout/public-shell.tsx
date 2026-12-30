@@ -5,6 +5,7 @@ import { Navbar } from "./navbar";
 import { Footer } from "./footer";
 import { FloatingAIDrawer } from "@/components/ai/floating-ai-drawer";
 import { FloatingCompareTray } from "@/components/property/floating-compare-tray";
+import { WelcomeTourModal } from "@/components/onboarding/welcome-tour-modal";
 
 export function PublicShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -17,6 +18,7 @@ export function PublicShell({ children }: { children: React.ReactNode }) {
       <Footer />
       <FloatingCompareTray />
       <FloatingAIDrawer />
+      <WelcomeTourModal />
     </div>
   );
 }

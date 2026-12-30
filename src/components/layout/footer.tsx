@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { BrandLogo } from "./navbar";
+import { ReplayTourButton } from "@/components/onboarding/welcome-tour-modal";
 
 export function Footer() {
   return (
@@ -51,13 +52,16 @@ export function Footer() {
             <p className="text-sm text-[#c7d3cc] leading-relaxed">
               Ask in plain English to compare neighborhoods, switch transport modes, or find budget-safe homes.
             </p>
-            <Link
-              href="/renter/ai"
-              className="inline-flex items-center gap-2 rounded-full bg-[#d8f36a] px-4 py-2 text-xs font-bold text-[#102c26] hover:bg-[#cbe952] transition-colors"
-            >
-              Launch AI Assistant
-              <ArrowUpRight className="h-3.5 w-3.5" />
-            </Link>
+            <div className="flex flex-wrap items-center gap-3">
+              <Link
+                href="/renter/ai"
+                className="inline-flex items-center gap-2 rounded-full bg-[#d8f36a] px-4 py-2 text-xs font-bold text-[#102c26] hover:bg-[#cbe952] transition-colors"
+              >
+                Launch AI Assistant
+                <ArrowUpRight className="h-3.5 w-3.5" />
+              </Link>
+              <ReplayTourButton />
+            </div>
           </div>
         </div>
 
