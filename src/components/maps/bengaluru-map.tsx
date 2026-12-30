@@ -94,6 +94,7 @@ export function InteractiveBengaluruMap({
 
   useEffect(() => {
     let cancelled = false;
+    let resizeTimer: ReturnType<typeof setTimeout> | null = null;
     async function init() {
       const L = (await import("leaflet")).default;
       if (cancelled || !containerRef.current || mapRef.current) return;
@@ -119,14 +120,28 @@ export function InteractiveBengaluruMap({
       setReady(true);
 
       // Ensure tiles size correctly once layout settles
-      setTimeout(() => map.invalidateSize(), 120);
+      resizeTimer = setTimeout(() => {
+        if (!cancelled && mapRef.current) {
+          try {
+            mapRef.current.invalidateSize();
+          } catch {
+            // Map removed during unmount
+          }
+        }
+      }, 120);
     }
     void init();
 
     return () => {
       cancelled = true;
+      if (resizeTimer) clearTimeout(resizeTimer);
       if (mapRef.current) {
-        mapRef.current.remove();
+        try {
+          mapRef.current.stop();
+          mapRef.current.remove();
+        } catch {
+          // Ignore leaflet teardown errors
+        }
         mapRef.current = null;
       }
       tileLayerRef.current = null;
@@ -249,7 +264,7 @@ export function InteractiveBengaluruMap({
     const fromLng = activeItem.property.coordinates.lng;
 
     void fetchRoadRouteCoords(fromLat, fromLng, anchor.lat, anchor.lng, ctrl.signal).then((coords) => {
-      if (ctrl.signal.aborted) return;
+      if (ctrl.signal.aborted || !mapRef.current || !routeLayerRef.current) return;
       group.clearLayers();
       if (coords && coords.length >= 2) {
         L.polyline(coords, { color: "#ffffff", weight: 7, opacity: 0.92, lineCap: "round", lineJoin: "round" }).addTo(group);
@@ -308,7 +323,11 @@ export function InteractiveBengaluruMap({
 
       {/* Bottom Floating Selected Property Card (clear of floating AI launcher) */}
       {activeItem && (
-        <div className="absolute bottom-6 left-3.5 right-3.5 z-[400] rounded-2xl border border-[#dfd8c7] bg-white/96 backdrop-blur-md p-3.5 shadow-xl flex items-center justify-between gap-3">
+        <div
+          className={`absolute bottom-5 left-3.5 z-[400] rounded-2xl border border-[#dfd8c7] bg-white/96 backdrop-blur-md p-3.5 shadow-xl flex items-center justify-between gap-3 ${
+            showInspectButton ? "right-16 sm:right-20" : "right-3.5"
+          }`}
+        >
           <div className="min-w-0">
             <div className="font-display text-sm font-bold text-[#102c26] truncate">
               {activeItem.property.title}

@@ -373,7 +373,7 @@ export async function orchestrateTrueStayAI(input: OrchestratorInput): Promise<O
     scenarioComparison,
     topPickInsights,
     pendingConfirmation,
-    aiEngine: intentUsedGrok || rec.usedGrok ? "grok_live" : "deterministic_fallback",
+    aiEngine: rec.usedGrok ? "grok_live" : "deterministic_fallback",
     toolCallsUsed,
   };
 }

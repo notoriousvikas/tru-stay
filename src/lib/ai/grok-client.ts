@@ -39,6 +39,7 @@ export async function callGrokChat(
   const maxRetries = Math.min(2, options.maxRetries ?? cfg.maxRetries);
   const routeLabel = cfg.provider === "xai" ? "xai/chat/completions" : "groq/chat/completions";
 
+  let useJsonFormat = Boolean(options.jsonMode);
   for (let attempt = 0; attempt <= maxRetries; attempt++) {
     const started = Date.now();
     try {
@@ -53,7 +54,7 @@ export async function callGrokChat(
           messages: options.messages,
           temperature: options.temperature ?? 0.2,
           max_tokens: options.maxTokens ?? 900,
-          ...(options.jsonMode ? { response_format: { type: "json_object" } } : {}),
+          ...(useJsonFormat ? { response_format: { type: "json_object" } } : {}),
         }),
         signal: AbortSignal.timeout(timeoutMs),
       });
@@ -69,6 +70,11 @@ export async function callGrokChat(
           service: "grok",
           errorMessage: `${cfg.provider.toUpperCase()} API HTTP ${status}`,
         });
+        // Retry once without response_format if provider rejected json_object mode with HTTP 400
+        if (status === 400 && useJsonFormat && attempt < maxRetries) {
+          useJsonFormat = false;
+          continue;
+        }
         if (attempt < maxRetries && (status === 429 || status >= 500)) {
           continue;
         }

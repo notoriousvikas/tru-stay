@@ -68,6 +68,7 @@ export async function GET(request: Request) {
 
   const { searchParams } = new URL(request.url);
   const statusFilter = searchParams.get("status") || "all";
+  const requestedPropertyId = searchParams.get("propertyId") || "";
 
   let filter: Record<string, unknown> = {};
   if (me.role === "renter") {
@@ -151,6 +152,30 @@ export async function GET(request: Request) {
       ownerName: p.ownerName || "Property Owner",
       image: p.images?.[0]?.url || "/images/properties/living-modern-1.jpg",
     }));
+
+    // Ensure deep-linked ?propertyId= is always selectable even if beyond top 50
+    if (
+      requestedPropertyId &&
+      isValidObjectId(requestedPropertyId) &&
+      !propertyOptions.some((o) => o.id === requestedPropertyId)
+    ) {
+      const extra = await Property.findOne({ _id: requestedPropertyId, status: "approved" })
+        .select("title locality rent maintenance parkingFee deposit ownerName images")
+        .lean();
+      if (extra) {
+        propertyOptions.unshift({
+          id: String(extra._id),
+          title: extra.title,
+          locality: extra.locality,
+          rent: extra.rent,
+          maintenance: extra.maintenance || 0,
+          parkingFee: extra.parkingFee || 0,
+          deposit: extra.deposit || 0,
+          ownerName: extra.ownerName || "Property Owner",
+          image: extra.images?.[0]?.url || "/images/properties/living-modern-1.jpg",
+        });
+      }
+    }
   }
 
   return NextResponse.json({ payments, summary, properties: propertyOptions });

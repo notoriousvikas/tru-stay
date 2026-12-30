@@ -29,6 +29,9 @@ export function Footer() {
               <li><Link href="/areas" className="hover:text-[#d8f36a] transition-colors">Neighborhoods</Link></li>
               <li><Link href="/compare" className="hover:text-[#d8f36a] transition-colors">Compare Homes</Link></li>
               <li><Link href="/pricing" className="hover:text-[#d8f36a] transition-colors">Pricing & Plans</Link></li>
+              <li><Link href="/about" className="hover:text-[#d8f36a] transition-colors">About Us</Link></li>
+              <li><Link href="/contact" className="hover:text-[#d8f36a] transition-colors">Contact Us</Link></li>
+              <li><Link href="/terms" className="hover:text-[#d8f36a] transition-colors">Terms & Conditions</Link></li>
             </ul>
           </div>
 
@@ -60,7 +63,11 @@ export function Footer() {
 
         <div className="mt-12 border-t border-white/12 pt-6 pb-16 sm:pb-6 sm:pr-40 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-[#9cb0a5]">
           <span>© {new Date().getFullYear()} TrueStay Bengaluru • Full-Stack Next.js Project</span>
-          <span>Deep Forest & Electric Lime Edition</span>
+          <div className="flex items-center gap-4">
+            <Link href="/about" className="hover:text-[#d8f36a] transition-colors">About</Link>
+            <Link href="/contact" className="hover:text-[#d8f36a] transition-colors">Contact</Link>
+            <Link href="/terms" className="hover:text-[#d8f36a] transition-colors">Terms</Link>
+          </div>
         </div>
       </div>
     </footer>

@@ -47,6 +47,7 @@ export function ChatInboxClient({ portalRole }: { portalRole: "renter" | "owner"
   const [activeId, setActiveId] = useState<string | null>(sp.get("thread"));
   const [mobileShowChat, setMobileShowChat] = useState<boolean>(Boolean(sp.get("thread")));
   const [messages, setMessages] = useState<MessageRow[]>([]);
+  const [messagesLoadedFor, setMessagesLoadedFor] = useState<string | null>(null);
   const [draft, setDraft] = useState("");
   const [loading, setLoading] = useState(true);
   const [sending, setSending] = useState(false);
@@ -73,6 +74,7 @@ export function ChatInboxClient({ portalRole }: { portalRole: "renter" | "owner"
     if (!res.ok) return;
     const d = await res.json();
     setMessages(d.messages ?? []);
+    setMessagesLoadedFor(threadId);
   }, []);
 
   useEffect(() => {
@@ -282,7 +284,12 @@ export function ChatInboxClient({ portalRole }: { portalRole: "renter" | "owner"
                 </div>
 
                 <div className="flex-1 overflow-y-auto p-4 space-y-3 bg-white">
-                  {messages.length === 0 ? (
+                  {messagesLoadedFor !== activeThread.id ? (
+                    <div className="space-y-3 py-4">
+                      <Skeleton className="h-12 w-2/3" />
+                      <Skeleton className="h-12 w-1/2 ml-auto" />
+                    </div>
+                  ) : messages.length === 0 ? (
                     <div className="text-center text-xs text-[#5c665f] py-10">
                       Send the first message below to discuss availability, visit slots, or deposit terms.
                     </div>

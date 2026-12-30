@@ -62,10 +62,10 @@ export function HowItWorksLightning() {
         return (
           <motion.div
             key={item.step}
-            initial={{ opacity: 0, y: 18 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.05 }}
-            transition={{ duration: 0.36, delay: i * 0.06 }}
+            viewport={{ once: true, amount: 0.01 }}
+            transition={{ duration: 0.3, delay: i * 0.04 }}
             onMouseEnter={() => setHoveredIdx(i)}
             onMouseLeave={() => setHoveredIdx(null)}
             onFocus={() => setHoveredIdx(i)}

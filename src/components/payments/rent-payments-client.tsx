@@ -165,7 +165,8 @@ export function RentPaymentsClient({ mode }: { mode: "renter" | "owner" | "admin
   const loadPayments = useCallback(async () => {
     setLoading(true);
     try {
-      const res = await fetch("/api/payments");
+      const qs = initialPropertyId ? `?propertyId=${encodeURIComponent(initialPropertyId)}` : "";
+      const res = await fetch(`/api/payments${qs}`);
       const data = await res.json();
       if (res.ok) {
         setPayments(data.payments || []);
@@ -174,14 +175,18 @@ export function RentPaymentsClient({ mode }: { mode: "renter" | "owner" | "admin
         );
         const propList: PropertyOption[] = data.properties || [];
         setProperties(propList);
-        if (!selectedPropertyId && propList.length > 0) {
-          setSelectedPropertyId(initialPropertyId || propList[0]!.id);
+        if (propList.length > 0) {
+          setSelectedPropertyId((prev) => {
+            if (prev && propList.some((p) => p.id === prev)) return prev;
+            if (initialPropertyId && propList.some((p) => p.id === initialPropertyId)) return initialPropertyId;
+            return propList[0]!.id;
+          });
         }
       }
     } finally {
       setLoading(false);
     }
-  }, [initialPropertyId, selectedPropertyId]);
+  }, [initialPropertyId]);
 
   useEffect(() => {
     void loadPayments();

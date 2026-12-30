@@ -120,7 +120,7 @@ export function DashboardShell({
         <div className="pointer-events-none absolute -top-20 -left-16 h-48 w-48 rounded-full bg-[#d8f36a]/12 blur-3xl" />
 
         {/* Brand Header */}
-        <div className="relative z-10 h-16 shrink-0 flex items-center justify-between px-5 border-b border-white/[0.08]">
+        <div className="relative z-10 h-14 shrink-0 flex items-center justify-between px-5 border-b border-white/[0.08]">
           <div className="flex flex-col leading-none">
             <BrandLogo inverted className="text-[1.35rem]" />
             <span className="mt-1 text-[9px] font-bold uppercase tracking-[0.2em] text-[#8fa599]">
@@ -135,8 +135,8 @@ export function DashboardShell({
 
         {/* User Profile Card */}
         {user && (
-          <div className="relative z-10 shrink-0 px-3.5 pt-3.5 pb-2">
-            <div className="rounded-2xl border border-white/10 bg-white/[0.06] backdrop-blur-sm p-3 flex items-center gap-3 shadow-inner">
+          <div className="relative z-10 shrink-0 px-3 pt-2.5 pb-1.5">
+            <div className="rounded-2xl border border-white/10 bg-white/[0.06] backdrop-blur-sm p-2.5 flex items-center gap-2.5 shadow-inner">
               <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#d8f36a] to-[#a9cf3a] text-[#102c26] font-display text-sm font-extrabold shadow-sm">
                 {initials}
               </div>
@@ -156,11 +156,11 @@ export function DashboardShell({
         )}
 
         {/* Grouped Navigation with Gliding Active Pill */}
-        <nav className="relative z-10 flex-1 overflow-y-auto no-scrollbar px-3 py-2 space-y-4">
+        <nav className="relative z-10 flex-1 overflow-y-auto no-scrollbar px-3 py-1.5 space-y-2.5">
           {sections.map((section, sIdx) => (
-            <div key={section.title ?? `group-${sIdx}`} className="space-y-1">
+            <div key={section.title ?? `group-${sIdx}`} className="space-y-0.5">
               {section.title && (
-                <div className="px-3 pb-1 text-[10px] font-bold uppercase tracking-[0.16em] text-[#7c9487]">
+                <div className="px-3 pb-0.5 text-[10px] font-bold uppercase tracking-[0.16em] text-[#7c9487]">
                   {section.title}
                 </div>
               )}
@@ -172,7 +172,7 @@ export function DashboardShell({
                     key={item.href}
                     href={item.href}
                     className={cn(
-                      "group relative flex items-center gap-3 rounded-xl px-3 py-2.5 text-[13px] font-semibold transition-colors",
+                      "group relative flex items-center gap-2.5 rounded-xl px-2.5 py-2 text-[13px] font-semibold transition-colors",
                       active ? "text-[#102c26]" : "text-[#cdd9d2] hover:text-white"
                     )}
                   >
@@ -227,7 +227,7 @@ export function DashboardShell({
         </nav>
 
         {/* Bottom Utility Dock */}
-        <div className="relative z-10 shrink-0 px-3 pt-3 pb-14 border-t border-white/[0.08] space-y-1.5 bg-[#091b17]/80 backdrop-blur-sm">
+        <div className="relative z-10 shrink-0 px-3 py-2.5 border-t border-white/[0.08] space-y-1 bg-[#091b17]/80 backdrop-blur-sm">
           <Link
             href="/search"
             className="group flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.06] px-3 py-2 text-xs font-semibold text-[#eef3f0] hover:bg-white/[0.12] hover:border-white/20 transition-all"

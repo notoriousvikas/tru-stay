@@ -1,16 +1,19 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { GitCompareArrows, X } from "lucide-react";
 import { useAppContext } from "@/components/providers/auth-context";
 import { Button } from "@/components/ui/button";
 import { AnimatePresence, motion } from "framer-motion";
 
 export function FloatingCompareTray() {
+  const pathname = usePathname();
   const { compareIds, clearCompare } = useAppContext();
+  const hidden = pathname.startsWith("/compare");
   return (
     <AnimatePresence>
-      {compareIds.length >= 1 && (
+      {!hidden && compareIds.length >= 1 && (
         <motion.div
           initial={{ y: 40, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}

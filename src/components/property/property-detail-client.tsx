@@ -221,8 +221,8 @@ export function PropertyDetailClient({
     : [{ url: "/images/properties/living-modern-1.jpg", alt: property.title }];
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3">
+    <div className="mx-auto max-w-7xl px-4 pt-8 pb-10 sm:px-6 sm:pt-10 space-y-6">
+      <div className="relative z-10 flex flex-wrap items-center justify-between gap-3 scroll-mt-24">
         <Link href={`/search?anchor=${anchorId}&mode=${mode}`} className="inline-flex items-center gap-1.5 text-sm font-medium text-[#5c665f] hover:text-[#102c26]">
           <ArrowLeft className="h-4 w-4" />
           Back to search results
