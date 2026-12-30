@@ -60,5 +60,5 @@ export function Badge({ className, variant, ...props }: BadgeProps) {
 }
 
 export function Skeleton({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) {
-  return <div className={cn("animate-pulse rounded-2xl bg-[#e7e1d2]", className)} {...props} />;
+  return <div className={cn("ts-skeleton rounded-2xl", className)} {...props} />;
 }

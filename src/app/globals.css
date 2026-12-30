@@ -233,6 +233,29 @@ body {
   box-shadow: 0 14px 36px rgba(10, 28, 23, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.1);
 }
 
+/* Warm-ivory shimmer sweep for smooth skeleton loading states */
+@keyframes tsShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.ts-skeleton {
+  background: linear-gradient(90deg, #eae4d5 25%, #f7f4ec 50%, #eae4d5 75%);
+  background-size: 200% 100%;
+  animation: tsShimmer 1.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ts-skeleton {
+    animation: none;
+    background: #eae4d5;
+  }
+}
+
 /* Custom sleek scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
