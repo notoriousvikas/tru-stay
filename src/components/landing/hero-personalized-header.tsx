@@ -74,7 +74,7 @@ export function HeroPersonalizedHeader() {
             line1: `Welcome back, ${firstName}.`,
             line2Before: "Pick your next ",
             accent: "home.",
-            sub: "Continue your Bengaluru search, pay rent with HRA receipts, chat with owners, or ask TrueStay AI.",
+            sub: "Continue your Bengaluru search, pay rent with HRA receipts, chat with owners, or ask tru-stay AI.",
             actions: [
               { href: "/renter", label: "Renter Hub", icon: LayoutDashboard, primary: true },
               { href: "/renter/saved", label: "Saved Homes", icon: Bookmark },

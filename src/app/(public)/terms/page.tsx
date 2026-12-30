@@ -5,13 +5,13 @@ import { Badge, Card } from "@/components/ui/card";
 export const metadata: Metadata = {
   title: "Terms & Conditions",
   description:
-    "Terms of service, demo payment disclosures, Sponsored Ads policy, and usage rules for TrueStay Bengaluru.",
+    "Terms of service, demo payment disclosures, Sponsored Ads policy, and usage rules for tru-stay Bengaluru.",
 };
 
 const SECTIONS = [
   {
     title: "1. Platform Purpose & Academic Demo Scope",
-    body: "TrueStay is a full-stack web application designed to help renters in Bengaluru estimate and compare the True Monthly Cost of residential rentals (rent, maintenance, parking, and commute). Seeded listings, sample routes, and demo accounts are fictional academic data clearly marked inside the interface and must not be treated as real, currently available leases.",
+    body: "tru-stay is a full-stack web application designed to help renters in Bengaluru estimate and compare the True Monthly Cost of residential rentals (rent, maintenance, parking, and commute). Seeded listings, sample routes, and demo accounts are fictional academic data clearly marked inside the interface and must not be treated as real, currently available leases.",
   },
   {
     title: "2. User Accounts & Roles",
@@ -19,7 +19,7 @@ const SECTIONS = [
   },
   {
     title: "3. True Monthly Cost Estimates & AI Recommendations",
-    body: "All True Monthly Cost calculations are executed deterministically using stated assumptions (transport mode, commuting days per month, fuel price, mileage, and maintenance). Estimated fares and demo travel times are not live carrier quotes. Best Value Scores (0–100) are recommendation heuristics, not scientifically validated or legally binding ratings. TrueStay AI only summarizes verified database records and does not guarantee property availability or pricing.",
+    body: "All True Monthly Cost calculations are executed deterministically using stated assumptions (transport mode, commuting days per month, fuel price, mileage, and maintenance). Estimated fares and demo travel times are not live carrier quotes. Best Value Scores (0–100) are recommendation heuristics, not scientifically validated or legally binding ratings. tru-stay AI only summarizes verified database records and does not guarantee property availability or pricing.",
   },
   {
     title: "4. Listings, Moderation & Ownership",
@@ -31,7 +31,7 @@ const SECTIONS = [
   },
   {
     title: "6. Sponsored Ads Policy",
-    body: "Property Owners may promote admin-approved listings using their Owner Wallet balance. Active Sponsored listings appear at the top of Search results and Featured Homes and are always visibly labelled as “Sponsored.” TrueStay tracks impressions and clicks accurately and allows owners and administrators to pause or end campaigns at any time.",
+    body: "Property Owners may promote admin-approved listings using their Owner Wallet balance. Active Sponsored listings appear at the top of Search results and Featured Homes and are always visibly labelled as “Sponsored.” tru-stay tracks impressions and clicks accurately and allows owners and administrators to pause or end campaigns at any time.",
   },
   {
     title: "7. Direct Messaging & Help Desk Conduct",
@@ -43,7 +43,7 @@ const SECTIONS = [
   },
   {
     title: "9. Limitation of Liability",
-    body: "TrueStay provides discovery, cost modeling, and communication tooling “as is” without warranties of uninterrupted service or lease outcome. Always physically inspect a property, verify legal ownership documents, and execute a formal rental agreement before transferring real money outside this demo application.",
+    body: "tru-stay provides discovery, cost modeling, and communication tooling “as is” without warranties of uninterrupted service or lease outcome. Always physically inspect a property, verify legal ownership documents, and execute a formal rental agreement before transferring real money outside this demo application.",
   },
   {
     title: "10. Contact & Updates",
@@ -60,7 +60,7 @@ export default function TermsPage() {
           Terms & Conditions
         </h1>
         <p className="text-sm text-[#5c665f]">
-          Last updated: December 30, 2026 · Effective for TrueStay Bengaluru web platform.
+          Last updated: December 30, 2026 · Effective for tru-stay Bengaluru web platform.
         </p>
       </div>
 

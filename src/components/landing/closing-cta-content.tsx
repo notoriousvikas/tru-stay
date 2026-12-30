@@ -112,7 +112,7 @@ export function ClosingCtaContent() {
         Ready to move in, <span className="text-[#d8f36a]">{firstName}?</span>
       </h2>
       <p className="text-sm sm:text-base text-[#dce5df] max-w-lg mx-auto">
-        Open your Renter Hub to compare saved homes, pay monthly rent, or get personalized guidance from TrueStay AI.
+        Open your Renter Hub to compare saved homes, pay monthly rent, or get personalized guidance from tru-stay AI.
       </p>
       <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
         <Link
@@ -127,7 +127,7 @@ export function ClosingCtaContent() {
           className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 backdrop-blur-md px-7 py-3.5 text-sm font-semibold text-white hover:bg-white/20 transition-colors"
         >
           <Sparkles className="h-4 w-4 text-[#d8f36a]" />
-          Ask TrueStay AI
+          Ask tru-stay AI
         </Link>
       </div>
     </div>

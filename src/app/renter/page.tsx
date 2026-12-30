@@ -79,7 +79,7 @@ export default function RenterDashboardPage() {
             <Link href="/search"><Search className="h-3.5 w-3.5" /> Search Homes</Link>
           </Button>
           <Button asChild size="sm">
-            <Link href="/renter/ai"><Sparkles className="h-3.5 w-3.5" /> Ask TrueStay AI</Link>
+            <Link href="/renter/ai"><Sparkles className="h-3.5 w-3.5" /> Ask tru-stay AI</Link>
           </Button>
         </div>
       </div>

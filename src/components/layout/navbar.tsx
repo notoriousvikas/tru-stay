@@ -187,7 +187,7 @@ export function Navbar({ variant = "solid" }: { variant?: "solid" | "hero" }) {
   }
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[#e3dccb] bg-[#f5f2e9]/92 backdrop-blur-md">
+    <header className="sticky top-0 z-40 glass-ivory">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 gap-4">
         <BrandLogo />
 
@@ -279,7 +279,7 @@ export function Navbar({ variant = "solid" }: { variant?: "solid" | "hero" }) {
             onClick={() => setOpen(false)}
             className="flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold text-[#102c26] bg-[#d8f36a]/50"
           >
-            <Sparkles className="h-4 w-4" /> TrueStay AI Assistant
+            <Sparkles className="h-4 w-4" /> tru-stay AI Assistant
           </Link>
           <div className="pt-2 border-t border-[#e3dccb] space-y-2">
             {user ? (

@@ -112,7 +112,7 @@ export default function TrueStayAIPage() {
         },
       ]);
     } catch {
-      toast.error("Network error while contacting TrueStay AI.");
+      toast.error("Network error while contacting tru-stay AI.");
     } finally {
       setLoading(false);
     }

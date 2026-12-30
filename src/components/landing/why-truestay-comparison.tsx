@@ -117,7 +117,7 @@ export function WhyTrueStayComparison() {
               <div className="text-xs font-bold uppercase tracking-widest text-[#d8f36a]">{propB.tag}</div>
               <h3 className="font-display text-xl font-bold text-white mt-0.5">{propB.label}</h3>
             </div>
-            <Badge variant="lime">TrueStay Pick</Badge>
+            <Badge variant="lime">tru-stay Pick</Badge>
           </div>
 
           <div className="relative">

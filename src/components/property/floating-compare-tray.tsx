@@ -18,7 +18,7 @@ export function FloatingCompareTray() {
           initial={{ y: 40, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           exit={{ y: 40, opacity: 0 }}
-          className="fixed bottom-5 left-1/2 -translate-x-1/2 z-30 flex items-center gap-3 rounded-full border border-white/15 bg-[#102c26] px-4 py-2 text-white shadow-2xl"
+          className="fixed bottom-5 left-1/2 -translate-x-1/2 z-30 flex items-center gap-3 rounded-full glass-dark px-4 py-2 text-white"
         >
           <span className="inline-flex items-center gap-1.5 text-xs font-semibold">
             <GitCompareArrows className="h-3.5 w-3.5 text-[#d8f36a]" />

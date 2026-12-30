@@ -195,7 +195,7 @@ export function UserMenu({ variant = "solid" }: { variant?: "hero" | "solid" }) 
                 className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-xs font-semibold text-[#102c26] hover:bg-[#f5f2e9] outline-none cursor-pointer"
               >
                 <Sparkles className="h-4 w-4 text-[#102c26]" />
-                TrueStay AI Assistant
+                tru-stay AI Assistant
               </Link>
             </DropdownMenu.Item>
 

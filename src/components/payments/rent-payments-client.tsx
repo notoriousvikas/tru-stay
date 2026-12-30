@@ -455,7 +455,7 @@ export function RentPaymentsClient({ mode }: { mode: "renter" | "owner" | "admin
       </div>
 
       {/* Modern Pill Filter Dock */}
-      <div className="rounded-3xl border border-[#dfd8c7] bg-white p-2.5 shadow-[0_6px_24px_rgba(16,44,38,0.06)] flex flex-col lg:flex-row lg:items-center gap-2.5">
+      <div className="rounded-3xl glass-surface p-2.5 flex flex-col lg:flex-row lg:items-center gap-2.5">
         <div className="relative flex-1 min-w-[200px]">
           <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#5c665f]" />
           <input
@@ -737,7 +737,7 @@ export function RentPaymentsClient({ mode }: { mode: "renter" | "owner" | "admin
                       type="text"
                       value={renterName}
                       onChange={(e) => setRenterName(e.target.value)}
-                      placeholder="Auto-filled if registered on TrueStay"
+                      placeholder="Auto-filled if registered on tru-stay"
                     />
                   </div>
                 </div>
@@ -1038,7 +1038,7 @@ export function RentPaymentsClient({ mode }: { mode: "renter" | "owner" | "admin
 
                 {receipt.isDemoPayment && (
                   <div className="rounded-xl bg-[#f7ebde] px-3 py-2 text-[11px] text-[#8c5420]">
-                    <strong>Demo Record:</strong> Generated via simulated TrueStay payment gateway for academic demonstration. Not valid as a tax filing document.
+                    <strong>Demo Record:</strong> Generated via simulated tru-stay payment gateway for academic demonstration. Not valid as a tax filing document.
                   </div>
                 )}
 

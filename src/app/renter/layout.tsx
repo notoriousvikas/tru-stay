@@ -2,7 +2,7 @@ import { DashboardShell, type NavItem } from "@/components/dashboard/dashboard-s
 
 const RENTER_NAV: NavItem[] = [
   { href: "/renter", label: "Overview", icon: "dashboard", section: "Discover" },
-  { href: "/renter/ai", label: "TrueStay AI", icon: "ai", section: "Discover" },
+  { href: "/renter/ai", label: "tru-stay AI", icon: "ai", section: "Discover" },
   { href: "/renter/saved", label: "Saved Homes", icon: "saved", section: "Discover" },
   { href: "/renter/searches", label: "Saved Searches", icon: "searches", section: "Discover" },
   { href: "/renter/messages", label: "Owner Messages", icon: "messages", section: "Connect & Pay" },

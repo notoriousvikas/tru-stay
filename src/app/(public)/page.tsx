@@ -235,7 +235,7 @@ export default async function LandingPage() {
         <FadeInUp className="space-y-8">
           <div className="max-w-2xl space-y-3">
             <span className="text-xs font-bold uppercase tracking-[0.14em] text-[#8c5420]">
-              Why TrueStay?
+              Why tru-stay?
             </span>
             <h2 className="font-display text-3xl sm:text-5xl font-extrabold tracking-tight text-[#102c26] leading-[1.08]">
               Rent is only half the story.

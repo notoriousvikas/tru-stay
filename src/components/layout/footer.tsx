@@ -13,7 +13,7 @@ export function Footer() {
               Find your home. Know your <span className="text-[#d8f36a]">real cost.</span>
             </p>
             <p className="max-w-md text-sm text-[#c7d3cc] leading-relaxed">
-              TrueStay combines Bengaluru property discovery, deterministic commute cost modeling, and
+              tru-stay combines Bengaluru property discovery, deterministic commute cost modeling, and
               grounded AI recommendations so renters never get surprised after signing a lease.
             </p>
             <p className="text-xs text-[#a4b5ab] rounded-xl border border-white/12 bg-white/5 px-3.5 py-2.5 max-w-md leading-relaxed">
@@ -47,7 +47,7 @@ export function Footer() {
           </div>
 
           <div className="md:col-span-3 space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-widest text-[#d8f36a]">TrueStay AI</h4>
+            <h4 className="text-xs font-bold uppercase tracking-widest text-[#d8f36a]">tru-stay AI</h4>
             <p className="text-sm text-[#c7d3cc] leading-relaxed">
               Ask in plain English to compare neighborhoods, switch transport modes, or find budget-safe homes.
             </p>
@@ -62,7 +62,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 border-t border-white/12 pt-6 pb-16 sm:pb-6 sm:pr-40 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-[#9cb0a5]">
-          <span>© {new Date().getFullYear()} TrueStay Bengaluru • Full-Stack Next.js Project</span>
+          <span>© {new Date().getFullYear()} tru-stay Bengaluru • Full-Stack Next.js Project</span>
           <div className="flex items-center gap-4">
             <Link href="/about" className="hover:text-[#d8f36a] transition-colors">About</Link>
             <Link href="/contact" className="hover:text-[#d8f36a] transition-colors">Contact</Link>

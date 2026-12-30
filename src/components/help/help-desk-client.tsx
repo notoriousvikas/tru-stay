@@ -78,7 +78,7 @@ const STATUS_TABS = [
 
 const RENTER_FAQS = [
   {
-    q: "Are TrueStay online rent payments real money?",
+    q: "Are tru-stay online rent payments real money?",
     a: "In this academic demo build, UPI, Card, and NetBanking payments are simulated so you can test the full checkout and HRA-style receipt flow safely without charging any bank account.",
   },
   {
@@ -91,7 +91,7 @@ const RENTER_FAQS = [
   },
   {
     q: "Why does a listing have a higher rent but lower True Monthly Cost?",
-    a: "TrueStay adds recurring maintenance, parking, and your round-trip daily commute cost (one-way fare × 2 × working days). Closer homes often save ₹2,000–₹5,000/mo in travel.",
+    a: "tru-stay adds recurring maintenance, parking, and your round-trip daily commute cost (one-way fare × 2 × working days). Closer homes often save ₹2,000–₹5,000/mo in travel.",
   },
 ];
 
@@ -106,7 +106,7 @@ const OWNER_FAQS = [
   },
   {
     q: "Why can't I message a renter before subscribing?",
-    a: "Direct Renter ↔ Owner chat requires an active TrueStay subscription plan (Owner Connect for landlords, Plus/Pro for renters) to keep inquiries verified and spam-free.",
+    a: "Direct Renter ↔ Owner chat requires an active tru-stay subscription plan (Owner Connect for landlords, Plus/Pro for renters) to keep inquiries verified and spam-free.",
   },
   {
     q: "What should I do if a tenant raises a maintenance complaint?",
@@ -352,7 +352,7 @@ export function HelpDeskClient({ mode }: { mode: "renter" | "owner" | "admin" })
       </div>
 
       {/* Modern Pill Filter Dock */}
-      <div className="rounded-3xl border border-[#dfd8c7] bg-white p-2.5 shadow-[0_6px_24px_rgba(16,44,38,0.06)] flex flex-col lg:flex-row lg:items-center gap-2.5">
+      <div className="rounded-3xl glass-surface p-2.5 flex flex-col lg:flex-row lg:items-center gap-2.5">
         <div className="relative flex-1 min-w-[200px]">
           <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#5c665f]" />
           <input

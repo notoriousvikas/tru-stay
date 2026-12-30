@@ -38,7 +38,7 @@ export function PricingClient() {
       return;
     }
     if (plan.audience === "owner" && user.role === "renter") {
-      toast.warning("Owner Connect is for Property Owner accounts. Pick TrueStay Plus or Pro.");
+      toast.warning("Owner Connect is for Property Owner accounts. Pick tru-stay Plus or Pro.");
       return;
     }
     if (plan.audience === "renter" && user.role === "owner") {
@@ -200,7 +200,7 @@ export function PricingClient() {
                     onClick={() => openCheckout(plan)}
                   >
                     <Sparkles className="h-3.5 w-3.5" />
-                    Choose {plan.name.replace("TrueStay ", "")}
+                    Choose {plan.name.replace("tru-stay ", "")}
                   </Button>
                 )}
               </div>

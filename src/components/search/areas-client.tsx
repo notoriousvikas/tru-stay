@@ -95,7 +95,7 @@ export function AreasClient() {
       </div>
 
       {/* Modern Unified Pill Filter Dock */}
-      <div className="rounded-3xl lg:rounded-full border border-[#dfd8c7] bg-white p-2 shadow-[0_8px_28px_rgba(16,44,38,0.06)] flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2.5">
+      <div className="rounded-3xl lg:rounded-full glass-surface p-2 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2.5">
         <div className="w-full lg:w-[340px] shrink-0 rounded-full bg-[#f5f2e9] px-2 py-1">
           <StyledSelect
             id="area-anchor"

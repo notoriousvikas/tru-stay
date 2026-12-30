@@ -99,7 +99,7 @@ export default function LoginPage() {
             Find your home. Know your <span className="text-[#d8f36a]">real cost.</span>
           </h2>
           <p className="text-sm text-[#d4ded8] leading-relaxed">
-            Access your saved homes, commute presets, direct owner messaging, and TrueStay AI assistant.
+            Access your saved homes, commute presets, direct owner messaging, and tru-stay AI assistant.
           </p>
         </div>
       </div>
@@ -113,7 +113,7 @@ export default function LoginPage() {
 
           <div className="space-y-1.5">
             <h1 className="font-display text-3xl font-extrabold text-[#102c26]">Welcome back</h1>
-            <p className="text-sm text-[#5c665f]">Sign in to continue to your TrueStay workspace.</p>
+            <p className="text-sm text-[#5c665f]">Sign in to continue to your tru-stay workspace.</p>
           </div>
 
           {error && (
@@ -232,7 +232,7 @@ export default function LoginPage() {
           </div>
 
           <p className="text-center text-sm text-[#5c665f]">
-            New to TrueStay?{" "}
+            New to tru-stay?{" "}
             <Link href="/register" className="font-bold text-[#102c26] underline underline-offset-4 hover:text-[#1a4037]">
               Create an account
             </Link>

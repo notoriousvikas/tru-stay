@@ -19,7 +19,7 @@ export function AIDiscoveryShowcase({ recommendations }: { recommendations: Rank
           Your personal home discovery agent.
         </h2>
         <p className="text-sm sm:text-base text-[#c7d3cc] leading-relaxed max-w-lg">
-          TrueStay AI doesn&apos;t guess prices or hallucinate listings. It parses your constraints,
+          tru-stay AI doesn&apos;t guess prices or hallucinate listings. It parses your constraints,
           queries approved MongoDB homes, computes your commute matrix, ranks by real monthly cost,
           and explains every trade-off transparently.
         </p>
@@ -40,7 +40,7 @@ export function AIDiscoveryShowcase({ recommendations }: { recommendations: Rank
             href="/renter/ai"
             className="inline-flex items-center gap-2 rounded-full bg-[#d8f36a] px-6 py-3 text-sm font-bold text-[#102c26] hover:bg-[#cbe952] transition-colors"
           >
-            Try TrueStay AI
+            Try tru-stay AI
             <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#102c26] text-[#d8f36a]">
               <ArrowUpRight className="h-3.5 w-3.5" />
             </span>

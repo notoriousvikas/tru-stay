@@ -109,7 +109,7 @@ export function CompareClient({ availableProperties }: { availableProperties: Pr
       </div>
 
       {/* Modern Pill Controls Dock */}
-      <div className="rounded-3xl border border-[#dfd8c7] bg-white p-2.5 sm:p-3 shadow-[0_8px_28px_rgba(16,44,38,0.06)] grid gap-2 sm:grid-cols-2 lg:grid-cols-[1.2fr_0.9fr_0.6fr_1.3fr]">
+      <div className="rounded-3xl glass-surface p-2.5 sm:p-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-[1.2fr_0.9fr_0.6fr_1.3fr]">
         <div className="rounded-2xl bg-[#f5f2e9] px-2.5 py-1.5">
           <label htmlFor="cmp-anchor" className="block px-2 text-[9px] font-bold uppercase tracking-widest text-[#5c665f]">
             Daily Anchor

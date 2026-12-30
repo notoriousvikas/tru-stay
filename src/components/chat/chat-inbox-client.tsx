@@ -159,7 +159,7 @@ export function ChatInboxClient({ portalRole }: { portalRole: "renter" | "owner"
             ? inquiryCount > 0
               ? `You have ${inquiryCount} renter inquiry thread(s) waiting. Activate Owner Connect to open and reply directly.`
               : "Activate the Owner Connect subscription to open chats and reply directly to interested Bengaluru renters."
-            : "No chat opens until you activate TrueStay Plus or Pro. Upgrade to message verified property owners directly, unlock unlimited saved homes, and access full comparison tools."}
+            : "No chat opens until you activate tru-stay Plus or Pro. Upgrade to message verified property owners directly, unlock unlimited saved homes, and access full comparison tools."}
         </p>
         <div className="flex flex-wrap justify-center gap-3 pt-2">
           <Button asChild size="lg">

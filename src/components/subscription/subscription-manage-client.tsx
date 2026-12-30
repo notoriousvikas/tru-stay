@@ -69,7 +69,7 @@ export function SubscriptionManageClient() {
   if (!loadingUser && !user) {
     return (
       <Card className="p-8 text-center space-y-3">
-        <p className="text-sm text-[#5c665f]">Sign in to manage your TrueStay subscription.</p>
+        <p className="text-sm text-[#5c665f]">Sign in to manage your tru-stay subscription.</p>
         <Button asChild size="sm"><Link href="/login">Sign in</Link></Button>
       </Card>
     );

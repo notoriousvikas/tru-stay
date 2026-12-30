@@ -17,8 +17,8 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(appUrl),
   title: {
-    default: "TrueStay — Find your home. Know your real cost.",
-    template: "%s | TrueStay Bengaluru",
+    default: "tru-stay. — Find your home. Know your real cost.",
+    template: "%s | tru-stay Bengaluru",
   },
   description:
     "AI-powered rental discovery for Bengaluru. Compare homes by True Monthly Cost — rent, commute cost, maintenance, and daily travel time.",
@@ -26,15 +26,15 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: appUrl,
-    siteName: "TrueStay",
-    title: "TrueStay — Find your home. Know your real cost.",
+    siteName: "tru-stay",
+    title: "tru-stay. — Find your home. Know your real cost.",
     description:
-      "Compare Bengaluru rentals by real monthly outgo: rent, commute fare, maintenance, and travel hours — powered by TrueStay AI.",
-    images: [{ url: "/images/hero/cta-architecture-night.jpg", width: 1200, height: 630, alt: "TrueStay Bengaluru" }],
+      "Compare Bengaluru rentals by real monthly outgo: rent, commute fare, maintenance, and travel hours — powered by tru-stay AI.",
+    images: [{ url: "/images/hero/cta-architecture-night.jpg", width: 1200, height: 630, alt: "tru-stay Bengaluru" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "TrueStay — Find your home. Know your real cost.",
+    title: "tru-stay. — Find your home. Know your real cost.",
     description: "Discover Bengaluru rental homes based on rent, commute cost, and daily travel time.",
   },
   robots: {

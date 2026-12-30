@@ -82,7 +82,7 @@ export default function PreferencesPage() {
     <div className="space-y-5 w-full max-w-5xl">
       <div>
         <h1 className="font-display text-2xl font-bold text-[#102c26]">Travel & Budget Preferences</h1>
-        <p className="text-sm text-[#5c665f]">Used as defaults in TrueStay Search, Recommendations, and AI Assistant.</p>
+        <p className="text-sm text-[#5c665f]">Used as defaults in tru-stay Search, Recommendations, and AI Assistant.</p>
       </div>
       <Card className="p-6">
         <form onSubmit={handleSave} className="space-y-4">

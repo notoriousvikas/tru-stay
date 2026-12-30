@@ -77,7 +77,7 @@ export default function SavedSearchesPage() {
             <h2 className="font-display text-lg font-bold text-[#102c26]">Saved Presets</h2>
             {saved.length === 0 ? (
               <Card className="p-6 text-sm text-[#5c665f]">
-                No saved searches yet. Click &ldquo;Save&rdquo; on the <Link href="/search" className="text-[#102c26] underline">Search page</Link> or ask TrueStay AI to save one.
+                No saved searches yet. Click &ldquo;Save&rdquo; on the <Link href="/search" className="text-[#102c26] underline">Search page</Link> or ask tru-stay AI to save one.
               </Card>
             ) : (
               <div className={`grid gap-3 ${saved.length === 1 ? "grid-cols-1" : "sm:grid-cols-2"}`}>

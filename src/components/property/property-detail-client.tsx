@@ -559,7 +559,7 @@ export function PropertyDetailClient({
             <div className="flex items-center justify-between">
               <h2 className="font-display text-base font-bold text-[#102c26] flex items-center gap-1.5">
                 <Sparkles className="h-4 w-4 text-[#102c26]" />
-                TrueStay AI Insight
+                tru-stay AI Insight
               </h2>
               {aiText && (
                 <Badge variant={aiText.usedGrok ? "success" : "muted"}>
@@ -678,7 +678,7 @@ export function PropertyDetailClient({
             </Dialog.Title>
             <Dialog.Description className="text-sm text-[#5c665f] leading-relaxed">
               Direct messaging with property owners is locked on the Free Explorer plan. Upgrade to{" "}
-              <strong>TrueStay Plus (₹299/mo)</strong> or <strong>Pro</strong> to unlock instant owner chat, unlimited
+              <strong>tru-stay Plus (₹299/mo)</strong> or <strong>Pro</strong> to unlock instant owner chat, unlimited
               saved homes, and full comparison tools.
             </Dialog.Description>
             <div className="flex justify-end gap-2 pt-2">

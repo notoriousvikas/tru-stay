@@ -5,9 +5,9 @@ import { ArrowUpRight, Calculator, Compass, ShieldCheck, Sparkles, TrainFront, U
 import { Badge, Card } from "@/components/ui/card";
 
 export const metadata: Metadata = {
-  title: "About TrueStay",
+  title: "About tru-stay",
   description:
-    "Learn how TrueStay helps Bengaluru renters discover homes based on real monthly cost — rent, maintenance, parking, and daily commute.",
+    "Learn how tru-stay helps Bengaluru renters discover homes based on real monthly cost — rent, maintenance, parking, and daily commute.",
 };
 
 const PILLARS = [
@@ -24,7 +24,7 @@ const PILLARS = [
   {
     icon: Sparkles,
     title: "Grounded Multi-Agent AI",
-    desc: "TrueStay AI orchestrates search, commute, cost, ranking, and recommendation tools strictly over verified database listings — never fabricated homes or prices.",
+    desc: "tru-stay AI orchestrates search, commute, cost, ranking, and recommendation tools strictly over verified database listings — never fabricated homes or prices.",
   },
   {
     icon: ShieldCheck,
@@ -39,7 +39,7 @@ export default function AboutPage() {
       {/* Hero Banner */}
       <section className="relative overflow-hidden rounded-[32px] bg-[#102c26] text-white p-8 sm:p-14 grid lg:grid-cols-12 gap-8 items-center">
         <div className="lg:col-span-7 space-y-5 relative z-10">
-          <Badge variant="lime">About TrueStay</Badge>
+          <Badge variant="lime">About tru-stay</Badge>
           <h1
             className="font-display font-extrabold tracking-tight leading-[1.03]"
             style={{ fontSize: "clamp(2rem, 4.6vw, 3.6rem)" }}
@@ -48,7 +48,7 @@ export default function AboutPage() {
           </h1>
           <p className="text-sm sm:text-base text-[#d4ded8] leading-relaxed max-w-xl">
             Renters in Bengaluru routinely sign leases for cheaper apartments far from work or college, only to spend
-            ₹4,000–₹6,000 extra every month and 30+ hours in traffic. TrueStay flips home search around: start with
+            ₹4,000–₹6,000 extra every month and 30+ hours in traffic. tru-stay flips home search around: start with
             your daily destination and compare the <strong>True Monthly Cost</strong> before you sign.
           </p>
           <div className="flex flex-wrap gap-3 pt-1">
@@ -121,7 +121,7 @@ export default function AboutPage() {
           <div className="rounded-2xl bg-[#f5f2e9] p-5 space-y-1.5">
             <div className="font-display font-bold text-[#102c26]">Renters</div>
             <p className="text-xs text-[#5c665f] leading-relaxed">
-              Search by commute anchor, compare up to 4 homes side by side, chat with verified owners, pay monthly rent with HRA-style receipts, and use TrueStay AI.
+              Search by commute anchor, compare up to 4 homes side by side, chat with verified owners, pay monthly rent with HRA-style receipts, and use tru-stay AI.
             </p>
           </div>
           <div className="rounded-2xl bg-[#f5f2e9] p-5 space-y-1.5">
@@ -143,7 +143,7 @@ export default function AboutPage() {
       <Card className="p-6 rounded-[24px] border-[#e5c9a8] bg-[#f7ebde]/65 flex flex-col sm:flex-row items-start gap-4">
         <Compass className="h-6 w-6 text-[#8c5420] shrink-0 mt-0.5" />
         <div className="space-y-1 text-xs sm:text-sm text-[#6f4219] leading-relaxed">
-          <strong className="text-[#102c26]">Academic Project Transparency:</strong> TrueStay is a full-stack Next.js
+          <strong className="text-[#102c26]">Academic Project Transparency:</strong> tru-stay is a full-stack Next.js
           college mini-project focused on Bengaluru rental discovery. Seeded property listings, demo commute estimates,
           online checkout payments, wallet top-ups, and HRA-format receipts are simulated for demonstration and clearly
           labelled inside the interface.

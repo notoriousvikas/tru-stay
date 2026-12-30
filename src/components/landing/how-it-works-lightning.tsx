@@ -27,7 +27,7 @@ const STEPS = [
     step: "04",
     icon: GitCompareArrows,
     title: "Compare & pick with AI",
-    desc: "Rank up to 4 homes side by side and ask TrueStay AI about trade-offs.",
+    desc: "Rank up to 4 homes side by side and ask tru-stay AI about trade-offs.",
   },
 ] as const;
 

@@ -7,14 +7,14 @@ import { ContactFormClient } from "@/components/contact/contact-form-client";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Get in touch with TrueStay Bengaluru for renter help, owner listings, rent payments, wallet support, or feedback.",
+    "Get in touch with tru-stay Bengaluru for renter help, owner listings, rent payments, wallet support, or feedback.",
 };
 
 export default function ContactPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-16 space-y-10">
       <div className="max-w-2xl space-y-3">
-        <Badge variant="lime">Contact TrueStay</Badge>
+        <Badge variant="lime">Contact tru-stay</Badge>
         <h1 className="font-display text-3xl sm:text-5xl font-extrabold tracking-tight text-[#102c26]">
           How can we help?
         </h1>

@@ -181,7 +181,7 @@ export function SearchClient({ initialData }: { initialData: SearchApiResponse }
   return (
     <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 space-y-5">
       {/* Modern Floating Capsule Search & Filter Dock */}
-      <div className="rounded-3xl border border-[#dfd8c7] bg-white p-2.5 sm:p-3 shadow-[0_8px_28px_rgba(16,44,38,0.06)] space-y-3">
+      <div className="rounded-3xl glass-surface p-2.5 sm:p-3 space-y-3">
         <div className="grid grid-cols-2 gap-2 lg:flex lg:items-center lg:gap-2">
           {/* Anchor inset capsule */}
           <div className="col-span-2 lg:flex-1 lg:min-w-[220px] rounded-2xl bg-[#f5f2e9] px-2.5 py-1.5">
@@ -403,7 +403,7 @@ export function SearchClient({ initialData }: { initialData: SearchApiResponse }
           <Button asChild size="sm" variant="outline">
             <Link href={`/renter/ai?anchor=${anchorPlaceId}&mode=${mode}`}>
               <Sparkles className="h-3.5 w-3.5 text-[#102c26]" />
-              Ask TrueStay AI
+              Ask tru-stay AI
             </Link>
           </Button>
           <div className="w-48">
