@@ -76,7 +76,7 @@ export function StyledSelect({
         <SelectPrimitive.Content
           position="popper"
           sideOffset={6}
-          className="z-[90] max-h-80 min-w-[var(--radix-select-trigger-width)] max-w-[min(92vw,440px)] overflow-hidden rounded-2xl border border-[#dfd8c7] bg-white p-1.5 shadow-[0_20px_50px_rgba(16,44,38,0.18)]"
+          className="z-[90] max-h-80 min-w-[var(--radix-select-trigger-width)] max-w-[min(92vw,440px)] overflow-hidden rounded-2xl border border-white/75 bg-white/88 backdrop-blur-md p-1.5 shadow-[0_20px_50px_rgba(16,44,38,0.16),inset_0_1px_0_rgba(255,255,255,0.9)]"
         >
           <SelectPrimitive.ScrollUpButton className="flex items-center justify-center py-1 text-[#5c665f]">
             <ChevronUp className="h-4 w-4" />

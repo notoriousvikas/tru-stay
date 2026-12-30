@@ -92,7 +92,7 @@ export function UserMenu({ variant = "solid" }: { variant?: "hero" | "solid" }) 
         <DropdownMenu.Content
           align="end"
           sideOffset={8}
-          className="z-50 w-64 rounded-2xl border border-[#dfd8c7] bg-white p-2 shadow-[0_20px_50px_rgba(16,44,38,0.18)]"
+          className="z-50 w-64 rounded-2xl border border-white/75 bg-white/88 backdrop-blur-md p-2 shadow-[0_20px_50px_rgba(16,44,38,0.16),inset_0_1px_0_rgba(255,255,255,0.9)]"
         >
           {/* User identity header */}
           <div className="px-3 py-2.5 border-b border-[#ebe6d8] space-y-1">

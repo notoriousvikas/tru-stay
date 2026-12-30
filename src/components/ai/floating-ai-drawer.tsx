@@ -181,7 +181,7 @@ export function FloatingAIDrawer() {
               </div>
 
               {/* Quick Navigation Redirects inside sidebar */}
-              <div className="px-4 py-2.5 border-b border-[#dfd8c7] bg-white flex items-center gap-1.5 overflow-x-auto">
+              <div className="px-4 py-2.5 border-b border-white/60 bg-white/72 backdrop-blur-md flex items-center gap-1.5 overflow-x-auto no-scrollbar">
                 {[
                   { href: "/search", label: "Search", icon: Search },
                   { href: "/compare", label: "Compare", icon: GitCompareArrows },
@@ -207,7 +207,7 @@ export function FloatingAIDrawer() {
               <div className="flex-1 overflow-y-auto p-4 space-y-4">
                 {turns.length === 0 && (
                   <div className="space-y-4">
-                    <div className="rounded-2xl bg-white border border-[#e3dccb] p-4 space-y-2">
+                    <div className="rounded-2xl glass-surface p-4 space-y-2">
                       <p className="font-display text-sm font-bold text-[#102c26]">
                         Find & compare homes right from this sidebar.
                       </p>

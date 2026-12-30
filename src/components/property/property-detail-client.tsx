@@ -390,7 +390,7 @@ export function PropertyDetailClient({
 
         {/* Right column: True Monthly Cost Engine + Scenario Calculator + AI Explanation */}
         <div className="space-y-5">
-          <Card className="p-5 border-2 border-[#102c26]/30 bg-white space-y-4">
+          <Card className="p-5 border border-[#102c26]/20 glass-surface space-y-4">
             <div className="flex items-start justify-between gap-2">
               <div>
                 <div className="text-xs font-bold uppercase tracking-wider text-[#102c26]">

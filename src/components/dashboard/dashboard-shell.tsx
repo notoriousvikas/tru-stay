@@ -280,7 +280,7 @@ export function DashboardShell({
         </header>
 
         {/* Mobile Pill Tab Bar */}
-        <div className="md:hidden flex gap-1.5 overflow-x-auto no-scrollbar px-3 py-2.5 border-b border-[#dfd8c7] bg-white/95 backdrop-blur-xs sticky top-14 z-20">
+        <div className="md:hidden flex gap-1.5 overflow-x-auto no-scrollbar px-3 py-2.5 border-b border-white/65 bg-white/78 backdrop-blur-md sticky top-14 z-20">
           {navItems.map((item) => {
             const Icon = ICONS[item.icon];
             const active = isActive(item);
